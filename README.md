@@ -100,8 +100,8 @@ Rutes generades:
 ## Desplegament
 
 No es desplega des d'aquí. El runbook complet és a
-[deploy/README.md](deploy/README.md); en curt, al VPS:
+[deploy/README.md](deploy/README.md); en curt, al servidor, a la carpeta del repo:
 
 ```bash
-cd /srv/personal/blog && git pull && docker compose -f compose.prod.yml up -d --build
+git pull && docker compose -f compose.prod.yml up -d --build
 ```
